@@ -32,9 +32,6 @@
 ### Compact Floating Pill (Media, Alerts, Bold Clock & Date)
 <img src="assets/01_Compact_Idle_Pill.png" alt="Compact Pill" />
 
-### Live Media & Thick Phone-Style Volume Bar
-<img src="assets/02_Media_And_Volume.png" alt="Media and Volume" />
-
 ### Real-Time CPU, GPU, RAM & Storage Monitor
 <img src="assets/03_System_Monitor.png" alt="System Monitor" />
 
