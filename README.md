@@ -14,7 +14,7 @@
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local%20%26%20Private-0EA5E9)](PRIVACY_POLICY.md)
 [![Trial](https://img.shields.io/badge/Free%20Trial-7%20Days%20%7C%20%244.99%20Once-F59E0B)](https://apps.microsoft.com/detail/9PG3FMKTRKQM?hl=en-us&gl=US&ocid=pdpshare)
 
-**A sleek floating top-center capsule pill for Windows 10 & 11 — featuring a 3D live Analog Clock & Calendar, 10 animated companion characters, live media & thick volume bar, CPU/GPU/RAM/Storage telemetry, Phone Link & Windows notifications, 12-hour DPAPI-encrypted clipboard history, and offline image/PDF tools.**
+**A sleek floating top-center capsule pill for Windows 10 & 11 — featuring a 3D live Analog Clock & Calendar, 20 animated companion characters with curvy sliding corner doors, live media & thick volume bar, CPU/GPU/RAM/Storage telemetry, Phone Link & Windows notifications, 12-hour DPAPI-encrypted clipboard history, and offline file/PDF tools.**
 
 [👉 Get FlowPill on the Microsoft Store](https://apps.microsoft.com/detail/9PG3FMKTRKQM?hl=en-us&gl=US&ocid=pdpshare) • [Screenshots](#screenshots) • [Key Features](#key-features) • [Privacy Policy](PRIVACY_POLICY.md) • [Support](https://github.com/Mrkalitaa/FlowPill/issues)
 
@@ -55,8 +55,8 @@
 ## Key Features
 
 - **Always-On-Top Floating Pill**: Floats smoothly at the top-center of your chosen monitor, never steals keyboard focus, and hides automatically during full-screen games and videos.
-- **3D Live Clock, 3D Calendar & Custom Typography**: Displays a 3D live analog clock, bold time, 3D flip-desk calendar icon, day, and date — with live sliders for **Time & Date Font Size (`75%–145%`)** and **Spacing (`4–72 DIPs`)**.
-- **10 Movie-Style Animated Pill Characters**: Choose from Hanging Monkey, Rope Tug-of-War Duo, Dancing Robot, Tabby Cat, Ollie Skateboarder, Shadow Ninja, Circus Acrobat, Velvet Bunny, Cinema Ghost, Cliff-Hanger Explorer, or **Random Cycle**, complete with a live **Character Speed** slider.
+- **3D Live Clock, 3D Calendar & Smooth Digit Refresh**: Displays a 3D live analog clock, tabular bold time that gently refreshes only the changing digits when minutes pass (zero pill bounce), and a 3D flip-desk calendar icon — with live sliders for **Time & Date Font Size (`75%–145%`)** and **Spacing (`4–72 DIPs`)**.
+- **20 Movie-Style Animated Characters & Curvy Sliding Doors**: Pick from 20 expressive characters — Hanging Monkey, Rope Tug-of-War Duo, Dancing Bot, Tabby Cat, Skateboarder, Shadow Ninja, Acrobat, Bunny, Cinema Ghost, Cliff-Hanger, Mini Astronaut, Emperor Penguin, Jetpack Pup, Night Owl, Cyber Fox, Bamboo Panda, Mini Wizard, Paper Glider, Spring Frog, and Baby T-Rex — or **Random Cycle**, where each character completes a full `A → Z` and `Z → A` round gliding smoothly in and out of curved glowing capsule doors.
 - **Silky GPU Spring Animations**: Smooth 60–144 Hz compositor spring transitions and tactile bouncy click physics across every control.
 - **Single Glowing Seekbar & Thick Volume Bar**: Control active media playback and drag system volume effortlessly with a touch-ready phone-style volume bar.
 - **Mouse-Wheel & Arrow Navigation**: Scroll your mouse wheel over the expanded pill (or use `‹` / `›`) to glide cleanly between pages without tab clutter.
@@ -65,6 +65,15 @@
 - **Live System Monitor**: View real-time CPU, RAM, GPU (name, VRAM & 3D load), and fixed drive storage at a glance.
 - **Offline File Shelf & Drop Zone**: Hold dragged files to drag out later, or compress, resize, convert, and merge images & PDFs 100% offline without overwriting originals.
 - **Themes, True Layered Opacity & Low-Spec Support**: Switch between **Pitch Black (AMOLED)**, **Dark**, **Light**, and **Follow Windows**, adjust translucent window opacity (`45%–100%`), compact/expanded scales independently, and run smoothly even on 4 GB DDR3, HDD, and dual-core Pentium PCs.
+
+---
+
+## What's New in v1.0.8.0
+
+- **20 Animated Pill Characters**: Added 10 new characters (Mini Astronaut, Waddling Penguin, Jetpack Pup, Night Owl, Cyber Fox, Bamboo Panda, Mini Wizard, Paper Glider Pilot, Spring Frog, Baby T-Rex) + full **Random Cycle**.
+- **Curvy Capsule Sliding Doors & `A → Z → A` Round-Trips**: Characters emerge smoothly through glowing curved capsule doors, travel cleanly across and back (`A → Z → A`), and tuck inside behind the door before switching.
+- **Smooth Minute-Digit Refresh**: Clock digits now cross-fade gently when minutes change without bouncing or resizing the pill.
+- **Reliable Move & Drag for All Files & Folders**: Fixed freezes and crashes when moving `.xlsx` spreadsheets, locked files, or folders through File Shelf.
 
 ---
 
