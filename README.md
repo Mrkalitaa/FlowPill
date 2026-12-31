@@ -48,6 +48,9 @@
 ### 6. Pitch Black (AMOLED), Dark & Light Themes · Live Size, Spacing & Speed Controls
 <img src="assets/06_Settings_Customization.png" alt="Settings" />
 
+### 7. All 20 Animated Pill Characters & Curvy Sliding Doors
+<img src="assets/07_All_20_Animated_Characters.png" alt="All 20 Animated Pill Characters" />
+
 </div>
 
 ---
